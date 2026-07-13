@@ -6,12 +6,20 @@ Without this plugin, Copilot can expose smaller client-side limits than you want
 
 ## Supported models
 
+Copilot models keep their official default context limits. GPT-5.3 Codex defaults to 400K; its `-1m` variant uses Copilot's official 1M extended context. Other `-1m` variants use their documented extended limits.
+
 - Claude Opus 4.6
 - Claude Opus 4.7
 - Claude Opus 4.8
 - Claude Sonnet 4.6
+- Claude Sonnet 5
+- Claude Fable 5
+- GPT-5.3 Codex
 - GPT-5.4
 - GPT-5.5
+- GPT-5.6 Luna
+- GPT-5.6 Sol
+- GPT-5.6 Terra
 
 ## Install
 

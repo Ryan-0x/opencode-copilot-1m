@@ -37,6 +37,42 @@ const MODEL_VARIANTS = [
     preserveExisting: true,
     limit: { context: 1050000, input: 922000 },
   },
+  {
+    baseID: "claude-sonnet-5",
+    variantID: "claude-sonnet-5-1m",
+    preserveExisting: false,
+    limit: { context: 1000000, input: 900000 },
+  },
+  {
+    baseID: "claude-fable-5",
+    variantID: "claude-fable-5-1m",
+    preserveExisting: false,
+    limit: { context: 1000000, input: 900000 },
+  },
+  {
+    baseID: "gpt-5.3-codex",
+    variantID: "gpt-5.3-codex-1m",
+    preserveExisting: true,
+    limit: { context: 1000000 },
+  },
+  {
+    baseID: "gpt-5.6-luna",
+    variantID: "gpt-5.6-luna-1m",
+    preserveExisting: true,
+    limit: { context: 1050000, input: 922000 },
+  },
+  {
+    baseID: "gpt-5.6-sol",
+    variantID: "gpt-5.6-sol-1m",
+    preserveExisting: true,
+    limit: { context: 1050000, input: 922000 },
+  },
+  {
+    baseID: "gpt-5.6-terra",
+    variantID: "gpt-5.6-terra-1m",
+    preserveExisting: true,
+    limit: { context: 1050000, input: 922000 },
+  },
 ] as const;
 
 export const plugin: Plugin = async () => {
